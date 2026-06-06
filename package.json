@@ -1,0 +1,11 @@
+{
+  "name": "ascender-landing",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "shot": "node tests/shot.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}

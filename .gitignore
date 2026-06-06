@@ -1,0 +1,6 @@
+node_modules/
+shots/
+tests/
+.DS_Store
+*.log
+/tmp/

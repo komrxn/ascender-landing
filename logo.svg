@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <!-- Left stroke: magenta top → cyan bottom -->
+    <linearGradient id="ascLeft" x1="0.85" y1="0.05" x2="0.05" y2="1">
+      <stop offset="0%"   stop-color="#FF1F8F"/>
+      <stop offset="35%"  stop-color="#C026D3"/>
+      <stop offset="70%"  stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06D9E1"/>
+    </linearGradient>
+    <!-- Right stroke: red top → orange bottom -->
+    <linearGradient id="ascRight" x1="0.15" y1="0.05" x2="0.95" y2="1">
+      <stop offset="0%"   stop-color="#FF2D55"/>
+      <stop offset="35%"  stop-color="#F43F5E"/>
+      <stop offset="70%"  stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FF7A1A"/>
+    </linearGradient>
+    <!-- Cross-bar: full rainbow sweep -->
+    <linearGradient id="ascBar" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%"   stop-color="#9333EA"/>
+      <stop offset="35%"  stop-color="#FF1F8F"/>
+      <stop offset="70%"  stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <!-- soft inner highlight -->
+    <radialGradient id="ascSheen" cx="0.5" cy="0.0" r="0.6">
+      <stop offset="0%"   stop-color="rgba(255,255,255,0.32)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Left stroke of A — wedge -->
+  <path d="M30 180
+           Q 40 175 56 170
+           L 92 32
+           Q 100 18 108 32
+           L 110 40
+           L 78 165
+           Q 70 178 56 178
+           Z"
+        fill="url(#ascLeft)"/>
+
+  <!-- Right stroke of A — wedge -->
+  <path d="M170 180
+           Q 160 175 144 170
+           L 108 32
+           Q 100 18 92 32
+           L 90 40
+           L 122 165
+           Q 130 178 144 178
+           Z"
+        fill="url(#ascRight)"/>
+
+  <!-- Cross-bar — curved sweep -->
+  <path d="M40 122
+           Q 100 100 162 116
+           Q 160 132 100 124
+           Q 60 130 38 138
+           Z"
+        fill="url(#ascBar)"/>
+
+  <!-- Subtle top highlight -->
+  <path d="M30 180
+           Q 40 175 56 170
+           L 92 32
+           Q 100 18 108 32
+           L 110 40
+           L 78 165
+           Q 70 178 56 178 Z
+           M 170 180
+           Q 160 175 144 170
+           L 108 32
+           Q 100 18 92 32
+           L 90 40
+           L 122 165
+           Q 130 178 144 178 Z"
+        fill="url(#ascSheen)"/>
+</svg>
